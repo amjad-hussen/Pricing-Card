@@ -1,0 +1,41 @@
+[
+  {
+    "id": 1,
+    "title": "Free Plan",
+    "price": "0",
+    "description": "Perfect for beginners exploring web development services.",
+    "features": [
+      "1 Website",
+      "Basic Support",
+      "Community Access"
+    ],
+    "buttonText": "Get Started"
+  },
+  {
+    "id": 2,
+    "title": "Basic Plan",
+    "price": "19",
+    "description": "Great for small projects and personal websites.",
+    "features": [
+      "5 Websites",
+      "Email Support",
+      "Basic SEO Optimization",
+      "1 GB Hosting"
+    ],
+    "buttonText": "Choose Basic"
+  },
+  {
+    "id": 3,
+    "title": "Pro Plan",
+    "price": "49",
+    "description": "Best for businesses and professional developers.",
+    "features": [
+      "Unlimited Websites",
+      "Priority Support",
+      "Advanced SEO Tools",
+      "10 GB Hosting",
+      "Custom Domain"
+    ],
+    "buttonText": "Choose Pro"
+  }
+]
